@@ -1,0 +1,5 @@
+B001 Beras_Premium Pangan 150 Karung
+B002 Air_Mineral Minuman 8 Dus
+B003 Selimut_Tebal Sandang 15 Buah
+B004 Obat_P3K Kesehatan 6 Paket
+B005 Tenda_Darurat Logistik 12 Unit
