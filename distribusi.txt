@@ -1,0 +1,4 @@
+DST-1 B001 Posko_Utara 100 100 Terpenuhi 1
+DST-2 B002 Posko_Selatan 20 12 Sebagian 2
+DST-3 B003 Posko_Timur 30 0 Menunggu 3
+DST-4 B001 Posko_Timur 15 0 Menunggu 4
